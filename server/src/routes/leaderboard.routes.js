@@ -10,3 +10,4 @@ router.get('/', LeaderboardController.getLeaderboard);
 router.get('/me', verifyToken, LeaderboardController.getMyRank);
 
 module.exports = router;
+
