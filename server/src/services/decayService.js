@@ -1,5 +1,6 @@
 const pool = require('../config/db');
 
+
 // How many days before tiles start decaying
 const DECAY_AFTER_DAYS = 7;
 
